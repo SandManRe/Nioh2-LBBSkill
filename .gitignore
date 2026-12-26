@@ -1,0 +1,8 @@
+*
+!/.gitignore
+!/README.md
+!/SKILLS.md
+!/RELEASE-TERMS.md
+!/CHANGELOG.md
+!/notices/
+!/notices/*.txt
